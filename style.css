@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{  
+    height: 100%;
+    width: 100%;
+    background-color: rgb(100, 161, 161);
+    padding: 30px;
+}
+
+.card{
+    height: 300px;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    transition: all ease 0.5s;
+}
+
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.bottom{
+    height: 40%;
+    width: 100%;
+    background:linear-gradient(transparent,black);
+    position: absolute;
+    bottom: -40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+    padding: 20px;
+     transition: all ease 0.5s;
+}
+.bottom h4{
+    color: white;
+}
+.bottom h3{
+    color: white;
+}
+
+
+.card:hover .bottom {
+    bottom: 0;
+
+}
